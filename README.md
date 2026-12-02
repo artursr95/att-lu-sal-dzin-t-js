@@ -1,1 +1,1 @@
-# att-lu-sal-dzin-t-js
+# attēlu_salīdzinātājs
