@@ -1,1 +1,1 @@
-pillow, numpy, scipy, scikit-image
+pillow, numpy, scipy, scikit-image bibliotēkas
